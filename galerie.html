@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - LA DOSE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .gallery-grid {
+            columns: 3 300px;
+            gap: 1.5rem;
+            padding: 2rem 0;
+        }
+
+        .gallery-item {
+            margin-bottom: 1.5rem;
+            break-inside: avoid;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .gallery-item img,
+        .gallery-item video,
+        .gallery-item iframe {
+            width: 100%;
+            display: block;
+            transition: var(--transition);
+            filter: grayscale(20%);
+        }
+
+        .gallery-item video,
+        .gallery-item iframe {
+            aspect-ratio: 9 / 16;
+            background: #000;
+            border: none;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(255, 77, 0, 0.2);
+        }
+
+        .gallery-item:hover img,
+        .gallery-item:hover video {
+            filter: grayscale(0%);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                columns: 2 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">LA <span>DOSE</span></a>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="galerie.html" class="active">Galerie</a>
+                <a href="equipe.html">L'Équipe</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="container" style="margin-top: 100px;">
+        <h1 class="gradient-text">Galerie d'Expériences</h1>
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">Plongez dans l'univers de LA DOSE à travers nos plus
+            beaux moments.</p>
+
+        <div class="gallery-grid" id="gallery">
+            <!-- Photos provided in the directory -->
+            <div class="gallery-item"><img src="DSC_4651 .jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4653 copie.jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4664 .jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4673.jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4685 .jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4726 .jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4751 .jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4794 .jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4811.jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4834.jpg.webp" alt="Expérience La Dose"></div>
+            <div class="gallery-item"><img src="DSC_4843.jpg.webp" alt="Expérience La Dose"></div>
+
+
+            <!-- Videos added to the gallery -->
+            <div class="gallery-item">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/jc7_5QRgHkI"
+                    title="YouTube video Shorts" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+            <div class="gallery-item">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/8GP9FVs04DM"
+                    title="YouTube video Shorts" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+            <div class="gallery-item">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/9rY9xmHeZE4"
+                    title="YouTube video Shorts" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+            <div class="gallery-item">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ADwmoELIJMA"
+                    title="YouTube video Shorts" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+            <div class="gallery-item">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/C3kplTT3kBg"
+                    title="YouTube video Shorts" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+            <div class="gallery-item">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/_JDAW_a5oC0"
+                    title="YouTube video Shorts" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 LA DOSE - Bohicon, Bénin. Tous droits réservés.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--text-muted);">Développé par <strong>Gody center
+                O196929655</strong></p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
